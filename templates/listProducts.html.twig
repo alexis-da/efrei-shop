@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block main %}
+    <h1>Liste des produits</h1>
+    <ul>
+        {% for product in products %}
+            <h2>{{ product.title }}</h2>
+            <a href=" {{ path ('single_product', {'id': product.id })}}">Voir les détails du produit</a>
+            <a href=" {{ path ('delete_product', {'id': product.id })}}">Supprimer le produit</a>
+           <a href=" {{ path ('update_product', {'id': product.id })}}">Modifer le produit</a>
+        {%  endfor %}
+    </ul>
+{% endblock main %}

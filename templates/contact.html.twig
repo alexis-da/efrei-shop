@@ -1,0 +1,34 @@
+{% extends 'base.html.twig' %}
+
+{% block main %}
+
+    <h1>Contact</h1>
+    {% if (message)%}
+        <h3>{{message}}</h3>
+    {% endif %}
+    <form method="POST">
+
+        <label>Nom
+            <input type="text" name="name" required>
+        </label>
+
+        <label>Prenom
+            <input type="text" name="firstname" required>
+        </label>
+
+        <label>Email
+            <input type="email" name="email" required>
+        </label>
+
+        <label>Objet
+            <input type="text" name="objet" required>
+        </label>
+
+        <label for="message">Message
+            <textarea name="message" id="message" cols="30" rows="10" required></textarea>
+        </label>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+{% endblock main %}

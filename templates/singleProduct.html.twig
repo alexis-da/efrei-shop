@@ -1,0 +1,12 @@
+{%  extends 'base.html.twig' %}
+{% block main %}
+    <h1> {{  product.title }}</h1>
+    <p> {{ product.description  }}</p>
+    <p> {{ product.price }}€</p>
+    {% if product.promotionalPrice %}
+    <p> {{ product.promotionalPrice }}€</p>
+    {% endif %}
+    <img src="{{ product.image }}" alt="image">
+
+{% endblock main %}
+

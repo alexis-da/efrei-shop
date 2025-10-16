@@ -1,0 +1,31 @@
+{% extends 'base.html.twig' %}
+
+{% block main %}
+    <h1>Modifier le produit</h1>
+
+    <form method="POST">
+
+        <label>Titre
+            <input type="text" name="title" value="{{product.title}}">
+        </label>
+
+        <label>Description
+            <input type="text" name="description" value="{{product.description}}">
+        </label>
+
+        <label>Prix
+            <input type="number" name="price" value="{{product.price}}">
+        </label>
+
+        <label>Prix en réduction
+            <input type="number" name="promotional_price" value="{{product.promotionalPrice}}">
+        </label>
+
+        <label>Image
+            <input type="text" name="image" value="{{product.image}}">
+        </label>
+
+        <button type="submit">Modifier</button>
+
+    </form>
+{% endblock main %}

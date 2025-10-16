@@ -1,0 +1,36 @@
+{% extends 'base.html.twig' %}
+
+{% block main %}
+    <h1>Créer un produit</h1>
+    {% if (title) and (not message) %}
+        <h3>Le produit {{ title }} a bien été créé</h3>
+    {% endif %}
+    {% if message %}
+    <h3>{{ message }}</h3>
+    {% endif %}
+    <form method="POST">
+
+        <label>Titre
+            <input type="text" name="title">
+        </label>
+
+        <label>Description
+            <input type="text" name="description">
+        </label>
+
+        <label>Prix
+            <input type="number" name="price">
+        </label>
+
+        <label>Prix en réduction
+            <input type="number" name="promotional_price">
+        </label>
+
+        <label>Image
+            <input type="text" name="image">
+        </label>
+
+        <button type="submit">Créer</button>
+
+    </form>
+{% endblock main %}
